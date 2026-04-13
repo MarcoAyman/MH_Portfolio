@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marco Hanna — AI &amp; Full Stack Developer</title>
+  <meta name="description" content="AI &amp; Full-Stack Developer building production-grade LLM pipelines, RAG systems, and end-to-end cloud applications. Based in Hildesheim, Germany." />
+  <meta name="author" content="Marco Hanna" />
+  <meta name="theme-color" content="#080b12" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Marco Hanna — AI &amp; Full Stack Developer" />
+  <meta property="og:description" content="Building production-grade LLM pipelines, RAG systems, and end-to-end cloud applications." />
+  <meta property="og:image" content="images/pic.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marco Hanna — AI &amp; Full Stack Developer" />
+  <meta name="twitter:description" content="Building production-grade LLM pipelines, RAG systems, and end-to-end cloud applications." />
+  <meta name="twitter:image" content="images/pic.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress"><div class="scroll-progress-bar" id="scrollProgress"></div></div>
+
+  <!-- Persistent starfield background -->
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">MH</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="aura-ring aura-ring-1"></div>
+      <div class="aura-ring aura-ring-2"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="orb orb-4"></div>
+      <div class="orb orb-5"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-title">Marco Hanna</h1>
+      <p class="hero-subtitle">
+        <span class="role-cycle" id="roleCycle">AI &amp; Full Stack Developer</span>
+      </p>
+      <p class="hero-desc">
+        I build production-grade AI systems and backend services — designing LLM
+        pipelines, deploying cloud-based applications, and shipping end-to-end
+        products from API to user interface.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-wheel"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm an AI &amp; Full-Stack Developer based in Hildesheim, Germany, with
+            experience designing LLM pipelines, deploying cloud applications,
+            and building end-to-end systems from API to UI. My journey has been
+            a global one — originally Egyptian, raised in Dubai, and now working
+            across European engineering teams.
+          </p>
+          <p>
+            At <strong>Halocline</strong>, I fine-tuned a custom Llama model inside
+            a multi-stage LLM pipeline for industrial layout generation and
+            benchmarked point-cloud segmentation models like Softgroup and Mask3D.
+            At <strong>Bosch</strong>, I built data pipelines and optimized a C++
+            image inference stack for deep learning workflows.
+          </p>
+          <p>
+            I care about shipping real systems: quota-aware backends, reproducible
+            containers, and evaluation frameworks that actually survive production
+            traffic.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Countries Lived In</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years Production AI</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">6</span>
+              <span class="stat-label">Shipped Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="card-glow"></div>
+          <div class="about-avatar">
+            <div class="avatar-aura"></div>
+            <img src="images/pic.png" alt="Marco Hanna" class="avatar-img" />
+          </div>
+          <div class="about-info-list">
+            <div class="info-row">
+              <i class="fa-solid fa-location-dot info-icon"></i>
+              <span>Hildesheim, Germany</span>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-graduation-cap info-icon"></i>
+              <span>M.Sc. Data Analytics — Uni Hildesheim</span>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-language info-icon"></i>
+              <span>Arabic · English (C1) · German (A2)</span>
+            </div>
+            <div class="info-row">
+              <i class="fa-solid fa-bolt info-icon"></i>
+              <span>Open to Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">Where I've Worked</h2>
+      </div>
+      <div class="experience-grid">
+
+        <a href="https://halocline.io/" target="_blank" rel="noopener" class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-img-wrap">
+            <img src="images/halo.png" alt="Halocline" />
+          </div>
+          <div class="exp-body">
+            <div class="exp-meta">
+              <span class="exp-date">Nov 2023 – Mar 2025</span>
+              <span class="exp-location">Osnabrück, Germany</span>
+            </div>
+            <h3 class="exp-company">Halocline GmbH &amp; Co. KG</h3>
+            <p class="exp-role">AI Software Engineer</p>
+            <div class="exp-tags">
+              <span>Fine-tuned Llama multi-stage LLM pipeline</span>
+              <span>JSON prompt pipelines for 2D/3D layouts</span>
+              <span>Softgroup &amp; Mask3D benchmarking</span>
+              <span>Linux ML workflow migration</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.bosch.com/" target="_blank" rel="noopener" class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-img-wrap">
+            <img src="images/bosch.png" alt="Bosch" />
+          </div>
+          <div class="exp-body">
+            <div class="exp-meta">
+              <span class="exp-date">Mar 2023 – Sep 2023</span>
+              <span class="exp-location">Hildesheim, Germany</span>
+            </div>
+            <h3 class="exp-company">Robert Bosch Corporate Research</h3>
+            <p class="exp-role">Data Engineer</p>
+            <div class="exp-tags">
+              <span>JSON/XML conversion for DL workflows</span>
+              <span>Offline labeling → online annotation bridge</span>
+              <span>C++ inference pipeline optimization</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Thesis row -->
+      <div class="thesis-grid">
+        <a href="https://github.com/MarcoAyman/Industrial-Layout-LLM" target="_blank" rel="noopener" class="thesis-card">
+          <div class="thesis-label">Master Thesis</div>
+          <h3 class="thesis-title">Leveraging LLMs for Industrial Layout Generation</h3>
+          <div class="thesis-gallery">
+            <img src="images/terminal.png" alt="Terminal" />
+            <img src="images/wandb.png" alt="Weights &amp; Biases" />
+            <img src="images/trainloss.png" alt="Training Loss" />
+            <img src="images/vs.png" alt="VS Code" />
+          </div>
+          <div class="thesis-tags">
+            <span>Llama 3</span><span>QLoRA</span><span>PyTorch</span><span>Evaluation Pipelines</span>
+          </div>
+        </a>
+
+        <a href="https://github.com/MarcoAyman/Plant-Wheat-Detection-Using-Ai" target="_blank" rel="noopener" class="thesis-card">
+          <div class="thesis-label">Bachelor Thesis</div>
+          <h3 class="thesis-title">Plant Wheat Detection Using AI</h3>
+          <div class="thesis-gallery">
+            <img src="images/w1.png" alt="W1" />
+            <img src="images/w2.png" alt="W2" />
+            <img src="images/w3.png" alt="W3" />
+            <img src="images/rcnn.png" alt="RCNN" />
+          </div>
+          <div class="thesis-tags">
+            <span>Faster R-CNN</span><span>PyTorch</span><span>Computer Vision</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>AI / ML</h3>
+          </div>
+          <div class="skill-tags">
+            <span>LLMs</span><span>RAG Pipelines</span><span>Prompt Engineering</span>
+            <span>Fine-tuning (QLoRA)</span><span>PyTorch</span><span>scikit-learn</span>
+            <span>Llama 3</span><span>Gemini API</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span>Python</span><span>FastAPI</span><span>Pydantic</span>
+            <span>SQLAlchemy</span><span>Node.js</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-window-maximize"></i></div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span>React.js</span><span>HTML / CSS</span><span>JavaScript</span>
+            <span>Streamlit</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Data</h3>
+          </div>
+          <div class="skill-tags">
+            <span>PostgreSQL</span><span>MySQL</span><span>ChromaDB</span>
+            <span>Vector DBs</span><span>Pandas</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud &amp; DevOps</h3>
+          </div>
+          <div class="skill-tags">
+            <span>Docker</span><span>GitHub Actions</span><span>Linux</span>
+            <span>AWS S3</span><span>EC2</span><span>Lambda</span>
+            <span>RDS</span><span>SageMaker</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-glow"></div>
+          <div class="skill-head">
+            <div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h3>Architecture</h3>
+          </div>
+          <div class="skill-tags">
+            <span>REST APIs</span><span>Microservices</span><span>ETL Pipelines</span>
+            <span>JSON-line Logging</span><span>Quota-aware Systems</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          </div>
+          <h3>Meridian Wealth — LLM Compliance Pipeline</h3>
+          <p>Two-agent LLM auditing system enforcing SEC/FINRA compliance with RAG retrieval and quota-aware logic. Reduced invalid outputs by 60% and supports 100+ audit requests/day via a real-time Streamlit dashboard.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Gemini API</span><span>Streamlit</span><span>Pydantic</span><span>RAG</span><span>Prompt Eng.</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/Meridian-Wealth-LLM-Compliance-Evaluation-Pipeline" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+            <a href="https://meridian-wealth-llm-compliance-evaluation-pipeline.streamlit.app/" target="_blank" rel="noopener" class="cta-btn cta-neon">
+              <i class="fa-solid fa-play"></i> Try Live Demo
+              <i class="fa-solid fa-arrow-right cta-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+          </div>
+          <h3>Industrial-Layout-LLM</h3>
+          <p>Fine-tuned Llama 3 with QLoRA for spatial reasoning in industrial layout generation. Modular evaluation framework with custom NOC/ODC metrics validated against real-world constraints.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Llama 3</span><span>QLoRA</span><span>PyTorch</span><span>WandB</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/Industrial-Layout-LLM" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-file-lines"></i></div>
+          </div>
+          <h3>DocuSense AI</h3>
+          <p>Full-stack RAG platform for semantic document search and Q&amp;A using LLM-based retrieval pipelines. FastAPI backend for parsing, embedding, and scalable query processing, containerized with Docker.</p>
+          <div class="project-tech">
+            <span>Python</span><span>FastAPI</span><span>React</span><span>ChromaDB</span><span>Llama 3</span><span>Docker</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/DocuSense-AI" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-chart-line"></i></div>
+          </div>
+          <h3>Customer Churn Prediction Microservice</h3>
+          <p>End-to-end ML microservice predicting customer churn with a FastAPI backend, a customer-facing entry form, and a real-time operations dashboard for production monitoring.</p>
+          <div class="project-tech">
+            <span>Python</span><span>FastAPI</span><span>scikit-learn</span><span>React</span><span>Vercel</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/Customer-Churn-Prediction-Microservice" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+            <a href="https://customer-churn-prediction-entry-for.vercel.app/" target="_blank" rel="noopener" class="cta-btn cta-neon">
+              <i class="fa-solid fa-user"></i> Customer App
+              <i class="fa-solid fa-arrow-right cta-arrow"></i>
+            </a>
+            <a href="https://customer-churn-prediction-operation.vercel.app/" target="_blank" rel="noopener" class="cta-btn cta-neon">
+              <i class="fa-solid fa-gauge-high"></i> Ops Dashboard
+              <i class="fa-solid fa-arrow-right cta-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          </div>
+          <h3>Cloud-Native Sales Intelligence</h3>
+          <p>Full-scale data engineering platform migrating SQL e-commerce data to Aiven Cloud with an end-to-end ETL pipeline and a live Streamlit dashboard.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Aiven Cloud</span><span>MySQL</span><span>Streamlit</span><span>Pandas</span><span>SQLAlchemy</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/Cloud-Native-Sales-Analytics" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+            <a href="https://cloud-native-sales-analytics-nxkdndogwk2kqjuy6ykqid.streamlit.app/" target="_blank" rel="noopener" class="cta-btn cta-neon">
+              <i class="fa-solid fa-play"></i> Try Live Demo
+              <i class="fa-solid fa-arrow-right cta-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-icon"><i class="fa-solid fa-flask"></i></div>
+          </div>
+          <h3>Machine Learning Foundation Lab</h3>
+          <p>Comprehensive implementation of core ML algorithms from scratch and with industry libraries. 11 intensive modules covering Neural Networks, SVMs, Decision Trees, and Matrix Factorization.</p>
+          <div class="project-tech">
+            <span>Python</span><span>PyTorch</span><span>scikit-learn</span><span>NLTK</span><span>Pandas</span><span>Jupyter</span>
+          </div>
+          <div class="project-cta">
+            <a href="https://github.com/MarcoAyman/Machine-Learning-Lab" target="_blank" rel="noopener" class="cta-btn cta-ghost">
+              <i class="fa-brands fa-github"></i> Code
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p class="contact-intro">
+            Have a project in mind, a role to fill, or just want to connect?
+            I'd love to hear from you.
+          </p>
+          <div class="contact-methods">
+            <a href="mailto:marcoayman1999@gmail.com?subject=Portfolio%20Inquiry" class="contact-method">
+              <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>marcoayman1999@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+4917629737645" class="contact-method">
+              <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <span>+49 176 2973 7645</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/marcoayman85/" target="_blank" rel="noopener" class="contact-method">
+              <div class="method-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/marcoayman85</span>
+              </div>
+            </a>
+            <a href="https://github.com/MarcoAyman" target="_blank" rel="noopener" class="contact-method">
+              <div class="method-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <strong>GitHub</strong>
+                <span>github.com/MarcoAyman</span>
+              </div>
+            </a>
+            <a href="RESUME.pdf" download="Marco_Hanna_Resume" class="contact-method">
+              <div class="method-icon"><i class="fa-solid fa-file-pdf"></i></div>
+              <div>
+                <strong>Resume</strong>
+                <span>Download PDF</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm"
+              action="https://formspree.io/f/mlgaelqq"
+              method="POST">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="_subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">MH</span>
+      <p>© 2026 Marco Hanna. Built with care.</p>
+      <div class="footer-links">
+        <a href="#hero">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
