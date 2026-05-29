@@ -309,6 +309,46 @@ body {
   box-shadow: 0 0 28px rgba(255,45,149,.5);
 }
 
+/* ── Hexagon honeycomb (Skills) ─────────────── */
+.hex-cell {
+  position: relative;
+  width: 76px;
+  flex-shrink: 0;
+}
+.hex-cell:hover { z-index: 25; }
+.hex-cell:hover .hex-rim { filter: drop-shadow(0 0 18px var(--c)) drop-shadow(0 0 6px var(--c)); }
+.hex-cell:hover .hex-label { opacity: 1; transform: translate(-50%, 0); }
+.hex-cell:hover .hex-face { background: linear-gradient(160deg, #18233a, #0b1019); }
+
+.hex-rim {
+  width: 76px; height: 88px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  background: linear-gradient(150deg, var(--c), color-mix(in srgb, var(--c) 45%, #ffffff));
+  display: flex; align-items: center; justify-content: center;
+  filter: drop-shadow(0 0 7px color-mix(in srgb, var(--c) 60%, transparent));
+  transition: filter .3s ease;
+}
+.hex-face {
+  width: 70px; height: 81px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  background: linear-gradient(160deg, #121a2b, #0b1019);
+  display: flex; align-items: center; justify-content: center;
+  transition: background .3s ease;
+}
+.hex-icon { font-size: 1.7rem; line-height: 1; }
+.hex-label {
+  position: absolute; top: 100%; left: 50%;
+  transform: translate(-50%, 7px);
+  margin-top: -10px; white-space: nowrap;
+  background: rgba(8, 11, 18, .96);
+  border: 1px solid var(--c);
+  color: #f0f4ff; font-size: .68rem; font-weight: 600;
+  padding: .22rem .6rem; border-radius: 7px;
+  opacity: 0; transition: opacity .25s ease, transform .25s ease;
+  pointer-events: none; z-index: 40;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .5);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .01ms !important;
