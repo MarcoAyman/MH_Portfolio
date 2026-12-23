@@ -280,7 +280,6 @@ section { position: relative; padding: clamp(6rem, 14vh, 11rem) var(--pad); }
 .contact footer { position: absolute; left: var(--pad); right: var(--pad); bottom: 1.4rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.5rem; font-size: .85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1rem; }
 .contact footer span { display: inline-flex; align-items: center; gap: .4rem; }
 .contact footer button { text-decoration: underline; text-underline-offset: 4px; }
-.impressum { flex-basis: 100%; text-align: left; font-family: var(--mono); font-size: .8rem; color: var(--amber); }
 
 /* modal */
 .modal { position: fixed; inset: 0; z-index: 60; background: rgba(2, 3, 9, .82); backdrop-filter: blur(16px); display: grid; place-items: center; padding: 1.2rem; }

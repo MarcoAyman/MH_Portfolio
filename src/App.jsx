@@ -183,7 +183,6 @@ function Stack() {
 
 function Contact() {
   const c = data.contact
-  const [imp, setImp] = useState(false)
   return (
     <section id="contact" data-pose="contact" className="contact">
       <motion.h2 initial={{ opacity: 0, y: 50, filter: 'blur(14px)' }} whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
@@ -197,9 +196,7 @@ function Contact() {
       </div>
       <footer>
         <span><Icon name="pin" size={15} />{c.location}</span>
-        <button type="button" onClick={() => setImp(!imp)} aria-expanded={imp}>Impressum</button>
         <span>© 2026 Marco Hanna</span>
-        {imp && <p className="impressum">[PLACEHOLDER — Impressum: full name and postal address according to § 5 DDG go here before launch.]</p>}
       </footer>
     </section>
   )
