@@ -118,7 +118,7 @@
    "org": "Halocline GmbH & Co. KG",
    "location": "Osnabrück, Germany",
    "kind": "work",
-   "summary": "Built a multi-stage LLM pipeline (Llama 3, QLoRA) that generates industrial layouts as JSON."
+   "summary": "Built a multi-stage LLM pipeline (Llama 3, LoRA) that generates industrial layouts as JSON."
   },
   {
    "dates": "10/2022 – 06/2025",
@@ -128,7 +128,7 @@
    "org": "University of Hildesheim",
    "location": "Hildesheim, Germany",
    "kind": "education",
-   "summary": "Thesis: fine-tuned Llama 3.2-1B on one 8 GB GPU to generate factory layouts as JSON."
+   "summary": "Thesis: fine-tuned Llama 3.2-1B (LoRA, 8-bit, 8 GB GPU); 94% spatially valid layouts from half-masked prompts."
   },
   {
    "dates": "03/2023 – 09/2023",
@@ -745,7 +745,7 @@
    "location": "Osnabrück, Germany",
    "dates": "11/2023 – 03/2025",
    "bullets": [
-    "Built a multi-stage LLM pipeline (Llama 3, QLoRA) that generates industrial layouts as JSON.",
+    "Built a multi-stage LLM pipeline (Llama 3, LoRA) that generates industrial layouts as JSON.",
     "Wrote Python tools that render the generated JSON as 2D and 3D layouts to compare prompt workflows.",
     "Benchmarked 2 speech models (Whisper, wav2vec2) and built local voice-control prototypes for a VR app.",
     "Evaluated 3 point-cloud segmentation models (SoftGroup, Mask3D, OneFormer3D) and moved training to Linux."
@@ -839,7 +839,7 @@
    "degree": "M.Sc. Data Analytics",
    "location": "Hildesheim, Germany",
    "dates": "10/2022 – 06/2025",
-   "detail": "Thesis: fine-tuned Llama 3.2-1B on one 8 GB GPU to generate factory layouts as JSON.",
+   "detail": "Thesis: fine-tuned Llama 3.2-1B (LoRA, 8-bit, 8 GB GPU); 94% spatially valid layouts from half-masked prompts.",
    "link": "https://github.com/MarcoAyman/Master-Thesis-Industrial-Layout-using-LLM"
   },
   {
