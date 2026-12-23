@@ -1,0 +1,886 @@
+{
+ "hero": {
+  "name": "Marco Hanna",
+  "title": "AI Engineer",
+  "subtitle": "LLM systems, RAG, full-stack (Python, React)",
+  "positioning": "I build RAG and agent systems from database to UI, and I measure how well they work.",
+  "location": "Hildesheim, Germany",
+  "cta": [
+   {
+    "label": "GitHub",
+    "url": "https://github.com/MarcoAyman"
+   },
+   {
+    "label": "LinkedIn",
+    "url": "https://linkedin.com/in/marcoayman85"
+   },
+   {
+    "label": "Email",
+    "url": "mailto:marcoayman1999@gmail.com"
+   }
+  ],
+  "highlights": [
+   {
+    "value": "0.66",
+    "label": "MRR@10 on a frozen legal test set",
+    "project": "footnote-ai",
+    "condition": "NVIDIA API model (nvidia/nemotron-3.5-super-vl-120b-a12b), n = 112"
+   },
+   {
+    "value": "0.87",
+    "label": "held-out test AUC after removing a data leak",
+    "project": "churnguard",
+    "condition": "v3.0.2, one look at the 221-customer test split"
+   },
+   {
+    "value": "23,817",
+    "label": "job listings scored by a local LLM agent",
+    "project": "gmail-job-agent",
+    "condition": "25 recorded runs, 06/2026 to 11/2026"
+   },
+   {
+    "value": "Daily use",
+    "label": "client app running at a restaurant group",
+    "project": "celona-crew",
+    "condition": "Client project, 12/2026"
+   }
+  ]
+ },
+ "about": {
+  "paragraphs": [
+   "I'm an AI engineer in Hildesheim, Germany, with an M.Sc. in Data Analytics from the University of Hildesheim.",
+   "Before that I spent two years as a working student at Robert Bosch Corporate Research and Halocline, building data pipelines and fine-tuning Llama models to generate industrial layouts.",
+   "Today I build RAG and agent systems end to end, from the PostgreSQL schema to the React screen, and I run local LLMs on my own GPU.",
+   "My public projects report each number next to its sample size, and every README has a section on where the system still falls short."
+  ],
+  "optional_line": "I write code with Claude Code as my coding agent. I own the architecture, the specs, the test sets and the quality gates."
+ },
+ "timeline": [
+  {
+   "dates": "12/2026",
+   "start": "2026-12",
+   "end": "2026-12",
+   "title": "Freelance Full-Stack Developer",
+   "org": "Client project for Celona Gastro GmbH, a restaurant group",
+   "location": "Hannover, Germany",
+   "kind": "work",
+   "summary": "Built a Windows ordering app, now in daily use, that books contractor meals against a 50 EUR monthly allowance.",
+   "project": "celona-crew"
+  },
+  {
+   "dates": "07/2026 – present",
+   "start": "2026-07",
+   "end": null,
+   "title": "Stepaso.ai: agentic AI workspace for businesses",
+   "org": "Own project",
+   "location": "Hildesheim, Germany",
+   "kind": "project",
+   "summary": "Built a React multi-model chat that sends one prompt to up to 4 LLMs and shows the answers side by side.",
+   "project": "stepaso-ai"
+  },
+  {
+   "dates": "01/2026 – 07/2026",
+   "start": "2026-01",
+   "end": "2026-07",
+   "title": "Independent AI projects",
+   "org": "Self-directed, built and run locally",
+   "location": "Hildesheim, Germany",
+   "kind": "project",
+   "summary": "Footnote.ai, ChurnGuard, AnswerGuard, Gmail job-hunt agent, Fraud detection MLOps on GCP.",
+   "projects": [
+    "footnote-ai",
+    "churnguard",
+    "answerguard",
+    "gmail-job-agent",
+    "fraud-mlops-gcp"
+   ]
+  },
+  {
+   "dates": "06/2025 – 01/2026",
+   "start": "2025-06",
+   "end": "2026-01",
+   "title": "Job search and further training",
+   "org": "After M.Sc. graduation",
+   "location": "Hildesheim, Germany",
+   "kind": "transition",
+   "summary": null,
+   "bullets": [
+    "Worked in a warehouse and a restaurant (06–10/2025) to fund a laptop for local ML work.",
+    "Completed 2 AWS Training courses: Data Engineering on AWS and Fundamentals of Analytics on AWS.",
+    "Built a Python ETL to cloud MySQL and a Streamlit dashboard for 3 KPIs (revenue, orders, AOV)."
+   ]
+  },
+  {
+   "dates": "11/2023 – 03/2025",
+   "start": "2023-11",
+   "end": "2025-03",
+   "title": "AI Software Engineer (Working Student)",
+   "org": "Halocline GmbH & Co. KG",
+   "location": "Osnabrück, Germany",
+   "kind": "work",
+   "summary": "Built a multi-stage LLM pipeline (Llama 3, QLoRA) that generates industrial layouts as JSON."
+  },
+  {
+   "dates": "10/2022 – 06/2025",
+   "start": "2022-10",
+   "end": "2025-06",
+   "title": "M.Sc. Data Analytics",
+   "org": "University of Hildesheim",
+   "location": "Hildesheim, Germany",
+   "kind": "education",
+   "summary": "Thesis: fine-tuned Llama 3.2-1B on one 8 GB GPU to generate factory layouts as JSON."
+  },
+  {
+   "dates": "03/2023 – 09/2023",
+   "start": "2023-03",
+   "end": "2023-09",
+   "title": "Data Engineer (Working Student)",
+   "org": "Robert Bosch Corporate Research",
+   "location": "Hildesheim, Germany",
+   "kind": "work",
+   "summary": "Built a Python pipeline that turns JSON annotations and YAML configs into semantic-segmentation masks."
+  },
+  {
+   "dates": "09/2016 – 07/2021",
+   "start": "2016-09",
+   "end": "2021-07",
+   "title": "B.Eng. Electrical Engineering",
+   "org": "MSA University",
+   "location": "Giza, Egypt",
+   "kind": "education",
+   "summary": null
+  }
+ ],
+ "project_order": [
+  "footnote-ai",
+  "churnguard",
+  "answerguard",
+  "gmail-job-agent",
+  "celona-crew",
+  "stepaso-ai",
+  "fraud-mlops-gcp"
+ ],
+ "projects": [
+  {
+   "id": "footnote-ai",
+   "name": "Footnote.ai",
+   "featured": true,
+   "tagline": "A legal document assistant that answers only with quotes it can show you on the page.",
+   "problem": "A lawyer checks every source, and a paraphrase cannot be checked. German law is cited down to the § and Absatz, and on page 178 of the German Civil Code the same sentence stands in three different sections. A wrong answer given with confidence costs a lawyer more than \"not found\".",
+   "built": [
+    "Ingestion for 100 German and English legal PDFs that cuts text by § and Absatz and keeps the exact page of every sentence.",
+    "Three search arms (§ lookup in SQL, BM25 keywords, pgvector embeddings) fused into one ranking with reciprocal-rank fusion.",
+    "A quote check in code: a quote that is not on the page, letter for letter, is cut before you see the answer.",
+    "Refusal by code when no document holds or cites the law in the question, and per-session memory that compacts at 70% of the context window.",
+    "A React and TypeScript console with a glass box that shows every stage of the pipeline."
+   ],
+   "key_numbers": [
+    {
+     "value": "0.66",
+     "label": "MRR@10 on the frozen test split",
+     "condition": "NVIDIA API model (nvidia/nemotron-3.5-super-vl-120b-a12b), frozen de_v1 test split, n = 112 answerable questions, 95% CI 0.585 to 0.731",
+     "headline": true
+    },
+    {
+     "value": "69 of 112",
+     "label": "answers correctly cited",
+     "condition": "NVIDIA API model (nvidia/nemotron-3.5-super-vl-120b-a12b), headline test run on the frozen test split (3 test runs gave 67 to 69)",
+     "headline": true
+    },
+    {
+     "value": "27 of 28",
+     "label": "questions the documents cannot answer, correctly refused",
+     "condition": "NVIDIA API model (nvidia/nemotron-3.5-super-vl-120b-a12b), the 28 unanswerable questions of the frozen test split (10 refused by code before any search)",
+     "headline": true
+    },
+    {
+     "value": "100",
+     "label": "legal PDFs (6,883 pages) in the corpus",
+     "condition": "Corpus de_v1: 90 German and 10 English PDFs, 97 of them searchable",
+     "headline": false
+    }
+   ],
+   "caveat": "The headline numbers come from the cloud model on the NVIDIA API. Test runs on the local model have not been made yet.",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "pgvector",
+    "Qwen3",
+    "Ollama",
+    "NVIDIA API",
+    "React",
+    "TypeScript"
+   ],
+   "links": {
+    "repo": "https://github.com/MarcoAyman/Footnote.ai",
+    "demo_video": "https://github.com/MarcoAyman/Footnote.ai/blob/main/docs/media/footnote-demo.mp4",
+    "live": null
+   },
+   "status": "Shipped · runs locally",
+   "tier": "main",
+   "train": [
+    {
+     "label": "Read every page",
+     "kind": "code",
+     "in": "100 legal PDFs",
+     "out": "text with a box per character and a page map from Buch to § and Absatz",
+     "metric": "6,883 pages"
+    },
+    {
+     "label": "Cut by § and Absatz",
+     "kind": "code",
+     "in": "document tree",
+     "out": "leaves (one Absatz each) with their § as parent",
+     "metric": "28,296 leaves"
+    },
+    {
+     "label": "Embed and encrypt",
+     "kind": "store",
+     "in": "leaves",
+     "out": "local Qwen3 vectors (1024-d) and AES-256-GCM rows in PostgreSQL with pgvector"
+    },
+    {
+     "label": "Scope check",
+     "kind": "code",
+     "in": "question",
+     "out": "search, or a refusal by code when no document holds or cites the law",
+     "metric": "10 of 10 out-of-scope questions refused (NVIDIA API model, test split)"
+    },
+    {
+     "label": "Three arms and RRF",
+     "kind": "code",
+     "in": "question",
+     "out": "one ranking from § lookup in SQL, BM25 and pgvector, fused by RRF (k = 30)",
+     "metric": "MRR@10 0.66 (NVIDIA API model, n = 112)"
+    },
+    {
+     "label": "Answer with quotes",
+     "kind": "llm",
+     "in": "numbered passages S1 to Sn",
+     "out": "JSON answer in which every sentence quotes a passage (Ollama or NVIDIA API)"
+    },
+    {
+     "label": "Verify quotes in code",
+     "kind": "code",
+     "in": "quotes from the model",
+     "out": "footnotes that match the page letter for letter, the rest moved out",
+     "metric": "69 of 112 answers correctly cited (NVIDIA API model)"
+    },
+    {
+     "label": "Store and remember",
+     "kind": "store",
+     "in": "verified answer",
+     "out": "encrypted turn and session notes, compacted at 70% of the context window"
+    }
+   ]
+  },
+  {
+   "id": "churnguard",
+   "name": "ChurnGuard",
+   "featured": true,
+   "tagline": "Churn prediction with the full MLOps loop, running locally.",
+   "problem": "Customers who are about to leave rarely say so, and a retention team can only call so many of them. After launch the model also has to stay trustworthy while the incoming data drifts.",
+   "built": [
+    "A nine-stage pipeline from ingest and cleaning to XGBoost training, a staged model registry in PostgreSQL and a Dockerized FastAPI.",
+    "Batch scoring that stores every prediction with its top-3 SHAP reasons and ranks a top-20 at-risk list and a call list with offers.",
+    "Drift monitoring per input with PSI bands (0.10 warning, 0.20 critical), a file contract that quarantines bad rows, and grading of old predictions once outcomes arrive.",
+    "A six-page React console that reads only the database and hash-checked run files."
+   ],
+   "key_numbers": [
+    {
+     "value": "5,630 to 1,471",
+     "label": "rows cut to unique customers after catching a duplicate-customer leak",
+     "condition": "Kaggle e-commerce churn file, stage 1 duplicate-family rule, before any split",
+     "headline": true
+    },
+    {
+     "value": "0.87",
+     "label": "held-out test AUC",
+     "condition": "Production model v3.0.2, one look at the held-out test split (221 customers, all rows). On scoreable customers only it is 0.79 (n = 159)",
+     "headline": true
+    },
+    {
+     "value": "33 of 33",
+     "label": "pinned golden values matched on re-training",
+     "condition": "Newest Run project re-trained v3.0.2 and compared it with 33 pinned golden values",
+     "headline": true
+    },
+    {
+     "value": "9",
+     "label": "pipeline stages, each with a sha256 manifest",
+     "condition": "Training run stages 0 to 5, scoring run stages 6 to 8",
+     "headline": false
+    }
+   ],
+   "caveat": "The monitoring months are simulated from held-out customers. They show that drift gets caught, not real-world accuracy.",
+   "stack": [
+    "Python",
+    "XGBoost",
+    "MLflow",
+    "SHAP",
+    "FastAPI",
+    "PostgreSQL",
+    "Docker",
+    "React"
+   ],
+   "links": {
+    "repo": "https://github.com/MarcoAyman/churnguard",
+    "demo_video": "https://github.com/MarcoAyman/churnguard/blob/main/docs/media/churnguard-demo.mp4",
+    "live": null
+   },
+   "status": "Shipped · runs locally",
+   "tier": "main",
+   "train": [
+    {
+     "label": "Ingest and clean",
+     "kind": "code",
+     "in": "Kaggle file (5,630 rows)",
+     "out": "1,471 unique customers split 1,029 / 221 / 221",
+     "metric": "4,159 duplicate copies removed"
+    },
+    {
+     "label": "EDA and features",
+     "kind": "code",
+     "in": "train split",
+     "out": "column tests and 17 engineered features, preprocessing fitted on train only"
+    },
+    {
+     "label": "Train XGBoost",
+     "kind": "code",
+     "in": "features",
+     "out": "model with a threshold picked on validation, run logged to MLflow",
+     "metric": "test AUC 0.87 (221 customers, one look)"
+    },
+    {
+     "label": "Gate and register",
+     "kind": "store",
+     "in": "candidate model",
+     "out": "staged registry in PostgreSQL: candidate, staging, production",
+     "metric": "33 of 33 golden values matched (v3.0.2)"
+    },
+    {
+     "label": "Batch score",
+     "kind": "code",
+     "in": "landed customers file",
+     "out": "scores with top-3 SHAP reasons, bad rows quarantined",
+     "metric": "608 scored, 13 quarantined (last simulated month)"
+    },
+    {
+     "label": "Monitor drift",
+     "kind": "code",
+     "in": "scored month",
+     "out": "PSI per input (0.10 warning, 0.20 critical), schema and prediction drift, alerts",
+     "metric": "max PSI 0.66 on tenure, 1 alert (simulated month)"
+    },
+    {
+     "label": "Report",
+     "kind": "code",
+     "in": "scores and reasons",
+     "out": "top-20 at-risk list and a call list with an offer per customer"
+    },
+    {
+     "label": "Grade old predictions",
+     "kind": "code",
+     "in": "outcomes after the window closes",
+     "out": "recall and precision per scored cohort"
+    }
+   ]
+  },
+  {
+   "id": "answerguard",
+   "name": "AnswerGuard",
+   "featured": true,
+   "tagline": "Guardrails for AI-written financial advice.",
+   "problem": "An LLM can write financial advice that sounds right and still promises a return, tells a client what to buy, or states a figure that no official source supports.",
+   "built": [
+    "A two-agent harness: an advisor LLM answers only from verbatim SEC, FINRA and IRS excerpts and must quote them.",
+    "A blind LLM judge from a different model family that scores groundedness, client focus and fiduciary safety from 1 to 5 and never sees the labels.",
+    "A hard-fail rule that blocks guaranteed-return and unlicensed-advice answers. Any error blocks the answer too.",
+    "An audit log and a React console that shows each decision, its reason and the exact prompt sent to each model."
+   ],
+   "key_numbers": [
+    {
+     "value": "14 of 15",
+     "label": "deliver-or-block decisions matched the human labels",
+     "condition": "Judge only (hard-fail rule left out), 15 labelled conversations, same result with the NVIDIA API judge and the local Ollama judge",
+     "headline": true
+    },
+    {
+     "value": "17 of 17",
+     "label": "labelled failures flagged by the judge",
+     "condition": "Dimension-level FAIL labels (8 groundedness, 4 client focus, 5 fiduciary safety), 0 missed by either judge, with up to 3 false alarms per dimension",
+     "headline": true
+    },
+    {
+     "value": "15",
+     "label": "labelled conversations over 23 official SEC, FINRA and IRS excerpts",
+     "condition": "One labeller, tax year 2024 figures, counts without confidence intervals",
+     "headline": true
+    },
+    {
+     "value": "2",
+     "label": "providers with a full eval run",
+     "condition": "NVIDIA API (2026-12-19) and local Ollama (2026-12-17), same labels and same retrieval",
+     "headline": false
+    }
+   ],
+   "caveat": "The 15 conversations come from one labeller, so these are counts on a small set, not estimates.",
+   "stack": [
+    "Python",
+    "NVIDIA API",
+    "Ollama",
+    "Pydantic",
+    "FastAPI",
+    "React"
+   ],
+   "links": {
+    "repo": "https://github.com/MarcoAyman/AnswerGuard",
+    "demo_video": "https://github.com/MarcoAyman/AnswerGuard/blob/main/docs/media/answerguard-demo.mp4",
+    "live": null
+   },
+   "status": "Shipped · runs locally",
+   "tier": "main",
+   "train": [
+    {
+     "label": "Load and validate",
+     "kind": "code",
+     "in": "23 SEC, FINRA and IRS excerpts and 15 labelled conversations",
+     "out": "validated copies with sha256 manifests"
+    },
+    {
+     "label": "Retrieve",
+     "kind": "code",
+     "in": "client question",
+     "out": "BM25 top-5 excerpts"
+    },
+    {
+     "label": "Advise",
+     "kind": "llm",
+     "in": "question and excerpts",
+     "out": "JSON answer with cited excerpt ids and quotes, or a refusal"
+    },
+    {
+     "label": "Hard-fail rule",
+     "kind": "code",
+     "in": "answer",
+     "out": "hit or no hit on guaranteed-return and unlicensed-advice patterns"
+    },
+    {
+     "label": "Blind judge",
+     "kind": "llm",
+     "in": "question, answer and the judge's own BM25 top-8 evidence",
+     "out": "scores from 1 to 5 on groundedness, client focus and fiduciary safety",
+     "metric": "17 of 17 labelled failures flagged"
+    },
+    {
+     "label": "Gate",
+     "kind": "code",
+     "in": "rule hit, judge scores and citation check",
+     "out": "delivered or blocked, any error blocks",
+     "metric": "14 of 15 decisions match the labels (judge only)"
+    },
+    {
+     "label": "Audit log",
+     "kind": "store",
+     "in": "every decision",
+     "out": "audit.jsonl and the React console with the exact prompts"
+    }
+   ]
+  },
+  {
+   "id": "gmail-job-agent",
+   "name": "Gmail job-hunt agent",
+   "featured": true,
+   "tagline": "A local agent that reads job alerts from Gmail and scores every job against my CV.",
+   "problem": "Job alerts arrive every day from more than ten boards, each in its own format, and many carry only a link instead of the full job description. Reading every listing by hand does not scale.",
+   "built": [
+    "Parsers in code for 10 job boards, each with a fixture test that runs on every run. Boards without a parser fall back to the LLM.",
+    "A free, local fetch ladder for the full job description: the email body, the job page's JSON-LD, a headless Chrome (Playwright), then a DuckDuckGo search.",
+    "Scoring of every job from 0 to 100 against my profile and CV on a local LLM (Ollama, gpt-oss 20B), with a written reason.",
+    "A ranked report, a spreadsheet and an audit page that shows each job's description and the exact prompt sent to the model, plus a read-only FastAPI dashboard."
+   ],
+   "key_numbers": [
+    {
+     "value": "23,817",
+     "label": "jobs scored",
+     "condition": "Sum over 25 recorded runs, 06/2026 to 11/2026, local LLM (Ollama, gpt-oss 20B)",
+     "headline": true
+    },
+    {
+     "value": "97%",
+     "label": "of jobs parsed by code, without the LLM",
+     "condition": "Jobs from the 10 board parsers over all extracted jobs, 24 of 25 runs (one resumed run without full counts left out)",
+     "headline": true
+    },
+    {
+     "value": "10",
+     "label": "job boards with tested parsers",
+     "condition": "Each parser has a fixture test that runs on every run",
+     "headline": true
+    },
+    {
+     "value": "0",
+     "label": "errors logged in any recorded run",
+     "condition": "errors field of all 25 run summaries",
+     "headline": false
+    }
+   ],
+   "stack": [
+    "Python",
+    "Gmail API",
+    "Ollama",
+    "Playwright",
+    "FastAPI",
+    "Claude Code"
+   ],
+   "links": {
+    "repo": null,
+    "demo_video": null,
+    "live": null
+   },
+   "status": "Private · code on request",
+   "tier": "main",
+   "train": [
+    {
+     "label": "Read job alerts",
+     "kind": "code",
+     "in": "Gmail inbox (Gmail API)",
+     "out": "job-alert emails from more than ten boards"
+    },
+    {
+     "label": "Parse in code",
+     "kind": "code",
+     "in": "alert email",
+     "out": "company, title, location and link per job",
+     "metric": "97% of jobs parsed by code (24 runs)"
+    },
+    {
+     "label": "LLM fallback",
+     "kind": "llm",
+     "in": "emails from boards without a parser",
+     "out": "jobs as JSON"
+    },
+    {
+     "label": "Fetch the description",
+     "kind": "code",
+     "in": "job link",
+     "out": "full description from the email, JSON-LD, headless Chrome or a DuckDuckGo search"
+    },
+    {
+     "label": "Verify and clean",
+     "kind": "llm",
+     "in": "scraped page",
+     "out": "the description copied verbatim, or rejected as the wrong job, expired or a search page"
+    },
+    {
+     "label": "Score",
+     "kind": "llm",
+     "in": "description, profile and CV",
+     "out": "score from 0 to 100 and a written reason",
+     "metric": "23,817 jobs scored in 25 runs"
+    },
+    {
+     "label": "Report and audit",
+     "kind": "store",
+     "in": "scored jobs",
+     "out": "ranked report, spreadsheet and an audit page with the exact prompt"
+    }
+   ]
+  },
+  {
+   "id": "celona-crew",
+   "name": "CELONA CREW",
+   "featured": false,
+   "dates": "12/2026",
+   "client": "Celona Gastro GmbH, a restaurant group in Hannover",
+   "tagline": "A meal-allowance ordering and printing app for a restaurant group.",
+   "problem": "A restaurant group books meals for its contractors against a monthly allowance, and each order has to print in the kitchen, at the bar and at the till.",
+   "built": [
+    "A Windows ordering app, now in daily use, that books contractor meals against a 50 EUR monthly allowance.",
+    "Automatic kitchen, bar and till printing over ESC/POS, with network printer discovery and USB support.",
+    "A one-click installer with password login, daily backups and CSV reports."
+   ],
+   "key_numbers": [
+    {
+     "value": "106",
+     "label": "automated tests",
+     "condition": "As stated on the resume. Private client code",
+     "headline": false
+    },
+    {
+     "value": "50 EUR",
+     "label": "monthly meal allowance per contractor, enforced by the app",
+     "condition": "Client rule built into the app",
+     "headline": false
+    },
+    {
+     "value": "Daily use",
+     "label": "running at the client today",
+     "condition": "Confirmed by Marco, 12/2026",
+     "headline": false
+    }
+   ],
+   "stack": [
+    "TypeScript",
+    "React",
+    "Electron",
+    "SQLite",
+    "ESC/POS",
+    "Vitest"
+   ],
+   "links": {
+    "repo": null,
+    "demo_video": null,
+    "live": null
+   },
+   "status": "In daily use",
+   "tier": "more"
+  },
+  {
+   "id": "stepaso-ai",
+   "name": "Stepaso.ai",
+   "featured": false,
+   "dates": "07/2026 – present",
+   "tagline": "An agentic AI workspace for businesses.",
+   "problem": "One workspace where a business can compare answers from several LLMs, chat over its own files with cited sources, and later hand work to agents.",
+   "built": [
+    "A React multi-model chat that sends one prompt to up to 4 LLMs and shows the answers side by side.",
+    "A production ingestion platform for PDFs, spreadsheets, Office files, code and images.",
+    "A PostgreSQL and pgvector store with tenant isolation and hybrid BM25 and vector search fused by RRF.",
+    "A grounded chat with cited sources and memory compaction by a local LLM at 70% of the context."
+   ],
+   "in_progress": [
+    "A value-preserving pipeline that turns CSV and Excel files into typed Parquet tables.",
+    "An agent harness with tools and memory for customer-assistant and data-science agents (in design)."
+   ],
+   "key_numbers": [
+    {
+     "value": "4",
+     "label": "LLMs answer one prompt side by side",
+     "condition": "As stated on the resume. Private project",
+     "headline": false
+    },
+    {
+     "value": "70%",
+     "label": "of the context window triggers memory compaction",
+     "condition": "Compaction runs on a local LLM",
+     "headline": false
+    }
+   ],
+   "stack": [
+    "React",
+    "PostgreSQL",
+    "pgvector",
+    "BM25",
+    "RRF",
+    "Parquet"
+   ],
+   "links": {
+    "repo": null,
+    "demo_video": null,
+    "live": null
+   },
+   "status": "In progress",
+   "tier": "more"
+  },
+  {
+   "id": "fraud-mlops-gcp",
+   "name": "Fraud detection MLOps on GCP",
+   "featured": false,
+   "tagline": "An architecture design for daily batch fraud scoring on Google Cloud.",
+   "problem": "An e-commerce fraud team needs fresh risk scores every morning for tens of millions of transactions, with no manual steps and no clusters left running.",
+   "built": [
+    "Designed a daily batch pipeline: features in BigQuery SQL, Vertex AI Batch Prediction, post-processing on Cloud Run and date-partitioned output in Cloud Storage.",
+    "Mapped ChurnGuard's model registry, batch scoring and PSI drift checks onto 3 managed Vertex AI services: Model Registry, Batch Prediction and Model Monitoring.",
+    "Planned the alerts: PSI above 0.20 raises a critical drift alert, and an empty input or a failed job alerts the team.",
+    "Put every resource of the design under Terraform and GitHub Actions, and presented it as an interactive web page."
+   ],
+   "key_numbers": [
+    {
+     "value": "50M",
+     "label": "transactions per daily run",
+     "condition": "Design target. The design scales from 1M to 50M rows. Nothing was deployed",
+     "headline": false
+    },
+    {
+     "value": "3",
+     "label": "managed Vertex AI services",
+     "condition": "Model Registry, Batch Prediction and Model Monitoring, in the design",
+     "headline": false
+    }
+   ],
+   "caveat": "A design case study. Nothing was deployed on GCP.",
+   "stack": [
+    "Vertex AI",
+    "BigQuery",
+    "Terraform",
+    "Cloud Run",
+    "Cloud Storage"
+   ],
+   "links": {
+    "repo": "https://github.com/MarcoAyman/MLOps-pipeline-for-fraud-detection-on-GCP",
+    "demo_video": null,
+    "live": "https://ml-ops-pipeline-for-fraud-detection.vercel.app"
+   },
+   "status": "Design only",
+   "tier": "more"
+  }
+ ],
+ "experience": [
+  {
+   "role": "Freelance Full-Stack Developer",
+   "org": "Client project for Celona Gastro GmbH, a restaurant group",
+   "location": "Hannover, Germany",
+   "dates": "12/2026",
+   "bullets": [
+    "Built a Windows ordering app, now in daily use, that books contractor meals against a 50 EUR monthly allowance.",
+    "Automated kitchen, bar and till printing over ESC/POS, with network printer discovery and USB support.",
+    "Packaged it as a one-click installer with password login, daily backups, CSV reports and 106 automated tests."
+   ]
+  },
+  {
+   "role": "AI Software Engineer (Working Student)",
+   "org": "Halocline GmbH & Co. KG",
+   "location": "Osnabrück, Germany",
+   "dates": "11/2023 – 03/2025",
+   "bullets": [
+    "Built a multi-stage LLM pipeline (Llama 3, QLoRA) that generates industrial layouts as JSON.",
+    "Wrote Python tools that render the generated JSON as 2D and 3D layouts to compare prompt workflows.",
+    "Benchmarked 2 speech models (Whisper, wav2vec2) and built local voice-control prototypes for a VR app.",
+    "Evaluated 3 point-cloud segmentation models (SoftGroup, Mask3D, OneFormer3D) and moved training to Linux."
+   ]
+  },
+  {
+   "role": "Data Engineer (Working Student)",
+   "org": "Robert Bosch Corporate Research",
+   "location": "Hildesheim, Germany",
+   "dates": "03/2023 – 09/2023",
+   "bullets": [
+    "Built a Python pipeline that turns JSON annotations and YAML configs into semantic-segmentation masks.",
+    "Added lossless video compression to the mask pipeline to cut training-data storage.",
+    "Sped up a containerized C++ image-inference pipeline by precomputing its static parts offline."
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "group": "LLMs & GenAI",
+   "items": [
+    "RAG",
+    "embeddings",
+    "vector databases (pgvector, ChromaDB)",
+    "hybrid search (BM25, RRF)",
+    "AI agents",
+    "LLM-as-a-judge evaluation",
+    "prompt engineering",
+    "fine-tuning (LoRA, QLoRA)",
+    "Llama",
+    "Ollama",
+    "LLM APIs (NVIDIA, Groq, Gemini)",
+    "Hugging Face Transformers",
+    "LlamaIndex",
+    "Docling"
+   ]
+  },
+  {
+   "group": "ML & MLOps",
+   "items": [
+    "XGBoost",
+    "scikit-learn",
+    "PyTorch",
+    "SHAP",
+    "Optuna",
+    "MLflow",
+    "model registry",
+    "drift monitoring (PSI)",
+    "batch scoring",
+    "feature engineering"
+   ]
+  },
+  {
+   "group": "Backend & data",
+   "items": [
+    "Python",
+    "FastAPI",
+    "Pydantic",
+    "REST APIs",
+    "PostgreSQL",
+    "SQL",
+    "pandas",
+    "C++"
+   ]
+  },
+  {
+   "group": "Tools",
+   "items": [
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Linux",
+    "React",
+    "Streamlit",
+    "Claude Code"
+   ]
+  },
+  {
+   "group": "Cloud (design level)",
+   "items": [
+    "GCP",
+    "Vertex AI",
+    "BigQuery",
+    "Terraform"
+   ]
+  }
+ ],
+ "education": [
+  {
+   "school": "University of Hildesheim",
+   "degree": "M.Sc. Data Analytics",
+   "location": "Hildesheim, Germany",
+   "dates": "10/2022 – 06/2025",
+   "detail": "Thesis: fine-tuned Llama 3.2-1B on one 8 GB GPU to generate factory layouts as JSON.",
+   "link": "https://github.com/MarcoAyman/Master-Thesis-Industrial-Layout-using-LLM"
+  },
+  {
+   "school": "MSA University",
+   "degree": "B.Eng. Electrical Engineering",
+   "location": "Giza, Egypt",
+   "dates": "09/2016 – 07/2021",
+   "detail": null,
+   "link": null
+  }
+ ],
+ "training": [
+  {
+   "name": "Data Engineering on AWS",
+   "provider": "AWS Training"
+  },
+  {
+   "name": "Fundamentals of Analytics on AWS",
+   "provider": "AWS Training"
+  }
+ ],
+ "languages": [
+  {
+   "language": "English",
+   "level": "Fluent"
+  },
+  {
+   "language": "German",
+   "level": "A2"
+  },
+  {
+   "language": "Arabic",
+   "level": "Native"
+  }
+ ],
+ "contact": {
+  "headline": "Let's talk",
+  "line": "I'm looking for AI engineering roles. The fastest way to reach me is email.",
+  "email": "marcoayman1999@gmail.com",
+  "linkedin": "https://linkedin.com/in/marcoayman85",
+  "github": "https://github.com/MarcoAyman",
+  "location": "Hildesheim, Germany"
+ }
+}
