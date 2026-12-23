@@ -158,7 +158,8 @@
   "gmail-job-agent",
   "celona-crew",
   "stepaso-ai",
-  "fraud-mlops-gcp"
+  "fraud-mlops-gcp",
+  "master-thesis"
  ],
  "projects": [
   {
@@ -724,6 +725,54 @@
     "live": "https://ml-ops-pipeline-for-fraud-detection.vercel.app"
    },
    "status": "Design only",
+   "tier": "more"
+  },
+  {
+   "id": "master-thesis",
+   "name": "Industrial layout LLM",
+   "featured": false,
+   "dates": "2025",
+   "tagline": "A fine-tuned Llama 3.2-1B that turns a work-area specification into a 2D factory layout in JSON.",
+   "problem": "Planning a factory work area by hand is slow: workbenches must form a U, shelves must line the walls, and objects need clearance without overlapping. With Halocline GmbH I tested whether a small LLM can produce such layouts from a short, partly missing specification.",
+   "built": [
+    "Fine-tuned Llama 3.2-1B-Instruct with LoRA and 8-bit quantization on one 8 GB GPU, training 0.14% of the weights.",
+    "Built a synthetic dataset of 4,600 augmented layouts with randomly masked specification fields.",
+    "Wrote metrics for object counts, sizes, area and spatial rules, and rebuilt the pipeline in 2026 with QLoRA (4-bit)."
+   ],
+   "key_numbers": [
+    {
+     "value": "94.4%",
+     "label": "spatially valid layouts with half the prompt fields masked",
+     "condition": "Thesis run, LoRA rank 8 with 8-bit quantization; 100% unmasked and 92.4% with 90% masked (thesis Table 5.2)",
+     "headline": false
+    },
+    {
+     "value": "0.14%",
+     "label": "of the weights trained (1.70M of 1.24B)",
+     "condition": "Thesis run, LoRA rank 8 on the q, k, v and o projections",
+     "headline": false
+    },
+    {
+     "value": "580 of 583",
+     "label": "spatially valid layouts in the 2026 rebuild",
+     "condition": "QLoRA 4-bit, 201 held-out specifications with 3 generations each; 583 of 603 parsed as layout JSON",
+     "headline": false
+    }
+   ],
+   "stack": [
+    "Python",
+    "PyTorch",
+    "Transformers",
+    "PEFT (LoRA)",
+    "bitsandbytes",
+    "Weights & Biases"
+   ],
+   "links": {
+    "repo": "https://github.com/MarcoAyman/Master-Thesis-Industrial-Layout-using-LLM",
+    "demo_video": "media/thesis-overview.mp4",
+    "live": null
+   },
+   "status": "Thesis · University of Hildesheim × Halocline",
    "tier": "more"
   }
  ],

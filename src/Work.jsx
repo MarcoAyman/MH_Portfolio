@@ -7,6 +7,7 @@ export const MEDIA = {
   'footnote-ai': { video: 'media/footnote-demo.mp4', poster: 'media/footnote.jpg', len: '95 s' },
   churnguard: { video: 'media/churnguard-demo.mp4', poster: 'media/churnguard.jpg', len: '1 min 44 s' },
   answerguard: { video: 'media/answerguard-demo.mp4', poster: 'media/answerguard.jpg', len: '58 s' },
+  'master-thesis': { video: 'media/thesis-overview.mp4', poster: 'media/thesis.jpg', len: '74 s', label: 'overview' },
 }
 const ACCENT = { 'footnote-ai': '#1FE5FF', churnguard: '#C8FF3E', answerguard: '#A894FF', 'gmail-job-agent': '#FFB13D' }
 const KIND = { code: { c: '#1FE5FF', name: 'Code' }, llm: { c: '#A894FF', name: 'LLM' }, store: { c: '#C8FF3E', name: 'Store' } }
@@ -120,7 +121,7 @@ function Links({ p, onPlay }) {
   const m = MEDIA[p.id]
   return (
     <div className="links">
-      {m && <button type="button" className="btn solid" onClick={() => onPlay(p)}><Icon name="play" size={16} />Watch demo <span className="mono">{m.len}</span></button>}
+      {m && <button type="button" className="btn solid" onClick={() => onPlay(p)}><Icon name="play" size={16} />Watch {m.label || 'demo'} <span className="mono">{m.len}</span></button>}
       {p.links.repo && <a className="btn" href={p.links.repo} target="_blank" rel="noreferrer"><Icon name="github" />GitHub</a>}
       {p.links.live && <a className="btn" href={p.links.live} target="_blank" rel="noreferrer"><Icon name="out" />Live page</a>}
     </div>
@@ -180,8 +181,8 @@ function Project({ p, idx, onPlay }) {
   )
 }
 
-const MORE_ACCENT = { 'celona-crew': '#C8FF3E', 'stepaso-ai': '#A894FF', 'fraud-mlops-gcp': '#1FE5FF' }
-function MoreRow({ p, i }) {
+const MORE_ACCENT = { 'celona-crew': '#C8FF3E', 'stepaso-ai': '#A894FF', 'fraud-mlops-gcp': '#1FE5FF', 'master-thesis': '#FFB13D' }
+function MoreRow({ p, i, onPlay }) {
   const [open, setOpen] = useState(false)
   return (
     <motion.li className={`more-row ${open ? 'open' : ''}`} style={{ '--a': MORE_ACCENT[p.id] }}
@@ -214,7 +215,7 @@ function MoreRow({ p, i }) {
                 {p.key_numbers.map((k) => <p key={k.label} className="num-c"><strong>{k.value}</strong> {k.label}. {k.condition}.</p>)}
                 {p.caveat && <p className="caveat">{p.caveat}</p>}
                 <p className="stackline">{p.stack.map((s) => <span key={s}>{s}</span>)}</p>
-                <Links p={p} />
+                <Links p={p} onPlay={onPlay} />
               </div>
             </div>
           </motion.div>
@@ -234,11 +235,11 @@ export function VideoModal({ p, onClose }) {
   return (
     <AnimatePresence>
       {p && (
-        <motion.div className="modal" role="dialog" aria-modal="true" aria-label={`${p.name} demo video`} onClick={onClose}
+        <motion.div className="modal" role="dialog" aria-modal="true" aria-label={`${p.name} ${m ? m.label || 'demo' : 'demo'} video`} onClick={onClose}
           initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
           <motion.div className="modal-in" onClick={(e) => e.stopPropagation()}
             initial={{ scale: 0.94, y: 20 }} animate={{ scale: 1, y: 0 }} exit={{ scale: 0.96, y: 10 }} transition={{ duration: 0.4, ease: EASE }}>
-            <div className="modal-bar"><strong>{p.name}</strong><span className="mono dim">demo · {m.len}</span>
+            <div className="modal-bar"><strong>{p.name}</strong><span className="mono dim">{m.label || 'demo'} · {m.len}</span>
               <button type="button" onClick={onClose} aria-label="Close video" autoFocus><Icon name="close" /></button></div>
             <video src={BASE + m.video} poster={BASE + m.poster} controls autoPlay playsInline />
           </motion.div>
@@ -261,8 +262,8 @@ export default function Work({ data, onPlay }) {
         {main.map((p, i) => <Project key={p.id} p={p} idx={i} onPlay={onPlay} />)}
       </section>
       <section id="more" data-pose="more" className="more">
-        <header className="sec-head"><h2>More work</h2><p>A client app in daily use, my own product in progress, and a cloud design study.</p></header>
-        <ul className="more-list">{more.map((p, i) => <MoreRow key={p.id} p={p} i={i} />)}</ul>
+        <header className="sec-head"><h2>More work</h2><p>A client app in daily use, my own product in progress, a cloud design study and my master's thesis.</p></header>
+        <ul className="more-list">{more.map((p, i) => <MoreRow key={p.id} p={p} i={i} onPlay={onPlay} />)}</ul>
       </section>
     </>
   )
